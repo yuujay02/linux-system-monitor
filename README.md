@@ -52,3 +52,8 @@ Generate a report:
 Ujjwal Kukreti
 
 GitHub: https://github.com/yuujay02
+## Screenshots
+
+### Linux System Monitor
+
+![System Monitor](screenshots/screenshot.png)
